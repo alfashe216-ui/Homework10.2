@@ -1,3 +1,6 @@
+
+Ссылка на репозиторий: https://github.com/alfashe216-ui/Homework10.2
+
 Задание 10.2
 
 
